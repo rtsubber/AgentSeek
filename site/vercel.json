@@ -2,39 +2,39 @@
   "rewrites": [
     {
       "source": "/v1/:path*",
-      "destination": "https://ron-system-product-name.tail38a93d.ts.net/agentreg/v1/:path*"
+      "destination": "https://api.your-domain.example/agentreg/v1/:path*"
     },
     {
       "source": "/agents/:path*",
-      "destination": "https://ron-system-product-name.tail38a93d.ts.net/agentreg/agents/:path*"
+      "destination": "https://api.your-domain.example/agentreg/agents/:path*"
     },
     {
       "source": "/categories/:path*",
-      "destination": "https://ron-system-product-name.tail38a93d.ts.net/agentreg/categories/:path*"
+      "destination": "https://api.your-domain.example/agentreg/categories/:path*"
     },
     {
       "source": "/blog",
-      "destination": "https://ron-system-product-name.tail38a93d.ts.net/agentreg/blog"
+      "destination": "https://api.your-domain.example/agentreg/blog"
     },
     {
       "source": "/blog/:path*",
-      "destination": "https://ron-system-product-name.tail38a93d.ts.net/agentreg/blog/:path*"
+      "destination": "https://api.your-domain.example/agentreg/blog/:path*"
     },
     {
       "source": "/claim",
-      "destination": "https://ron-system-product-name.tail38a93d.ts.net/agentreg/claim"
+      "destination": "https://api.your-domain.example/agentreg/claim"
     },
     {
       "source": "/og-image/:path*",
-      "destination": "https://ron-system-product-name.tail38a93d.ts.net/agentreg/og-image/:path*"
+      "destination": "https://api.your-domain.example/agentreg/og-image/:path*"
     },
     {
       "source": "/.well-known/:path*",
-      "destination": "https://ron-system-product-name.tail38a93d.ts.net/agentreg/.well-known/:path*"
+      "destination": "https://api.your-domain.example/agentreg/.well-known/:path*"
     },
     {
       "source": "/openapi.json",
-      "destination": "https://ron-system-product-name.tail38a93d.ts.net/agentreg/openapi.json"
+      "destination": "https://api.your-domain.example/agentreg/openapi.json"
     }
   ],
   "redirects": [
